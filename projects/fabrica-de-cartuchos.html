@@ -3,77 +3,152 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Fábrica de Cartuchos — Antonia Gallegos." />
-    <title>Fábrica de Cartuchos — Antonia Gallegos</title>
+    <title>Fábrica de Cartuchos — Cocina residencial · Antonia Gallegos</title>
+    <meta name="description" content="Fábrica de Cartuchos: cocina para una familia de dos con colores suaves y divertidos, funcional y acogedora. Proyecto de Antonia Gallegos." />
+    <meta name="theme-color" content="#f8f1e3" />
+    <link rel="canonical" href="https://bizcis.github.io/Antonia_portfolio/projects/fabrica-de-cartuchos.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Antonia Gallegos — Arquitectura e interiorismo" />
+    <meta property="og:title" content="Fábrica de Cartuchos — Cocina residencial · Antonia Gallegos" />
+    <meta property="og:description" content="Fábrica de Cartuchos: cocina para una familia de dos con colores suaves y divertidos, funcional y acogedora. Proyecto de Antonia Gallegos." />
+    <meta property="og:url" content="https://bizcis.github.io/Antonia_portfolio/projects/fabrica-de-cartuchos.html" />
+    <meta property="og:image" content="https://bizcis.github.io/Antonia_portfolio/assets/images/p05-01.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300..700;1,62.5,300..700&family=Mrs+Saint+Delafield&display=swap" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
+
     <header class="site-header">
-      <a class="brand" href="../index.html">Antonia Gallegos</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
-        <span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Principal">
-        <a href="../about.html">Quién soy</a>
-        <a href="index.html" aria-current="page">Proyectos</a>
-        <a href="../cv.html">CV</a>
-        <a href="../contact.html">Conectar</a>
+      <nav class="wrap site-header__inner" aria-label="Principal">
+        <div class="site-nav site-nav--left">
+          <a href="../about.html">Sobre mí</a>
+          <a href="../projects/index.html" aria-current="page">Proyectos</a>
+        </div>
+        <a class="brand" href="../index.html">Antonia Gallegos</a>
+        <div class="site-nav site-nav--right">
+          <a href="../cv.html">CV</a>
+          <a href="../contact.html">Contacto</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__label">Menú</span><span class="nav-toggle__icon" aria-hidden="true"></span>
+        </button>
       </nav>
     </header>
 
-    <main id="main" class="project-detail">
-      <div class="project-detail__top">
-        <div>
-          <p class="project-detail__kicker">Proyecto</p>
-          <hr class="accent-rule" />
-          <h1>Fábrica de Cartuchos</h1>
-        </div>
-        <p class="mark side-mark"><span>Antonia Gallegos</span><span>Arquitecta</span></p>
-      </div>
-
-      <div class="project-gallery">
-        <img src="../assets/images/p05-01.jpg" alt="Vista de la cocina Fábrica de Cartuchos" />
-        <img src="../assets/images/p05-02.jpg" alt="Isla y mobiliario" />
-        <img src="../assets/images/p05-03.jpg" alt="Detalle de acabados" />
-      </div>
-
-      <div class="project-detail__bottom">
-        <p>
-          Pensado para una familia de dos, este proyecto combina colores suaves y
-          divertidos que transmiten frescura y entusiasmo. La cocina se concibe
-          como un espacio funcional y acogedor, donde el diseño suave y creativo
-          acompaña el inicio de una nueva etapa.
-        </p>
-        <aside class="palette" aria-label="Paleta de colores">
-          <h2>Paleta de colores</h2>
-          <ul class="palette__swatches">
-            <li style="background:#b4a994" title="#b4a994"></li>
-            <li style="background:#716451" title="#716451"></li>
-            <li style="background:#c3a47b" title="#c3a47b"></li>
-          </ul>
-        </aside>
-      </div>
-
-      <nav class="project-nav" aria-label="Proyectos vecinos">
-        <a href="dr-alt-285.html">← Dr. Alt 285</a>
-        <a href="cocina-polanco.html">Cocina Polanco →</a>
+    <div class="mobile-menu" id="mobile-menu" inert>
+      <nav aria-label="Menú móvil">
+        <a href="../index.html"><span class="index-num">01</span>Inicio</a>
+        <a href="../about.html"><span class="index-num">02</span>Sobre mí</a>
+        <a href="../projects/index.html" aria-current="page"><span class="index-num">03</span>Proyectos</a>
+        <a href="../cv.html"><span class="index-num">04</span>CV</a>
+        <a href="../contact.html"><span class="index-num">05</span>Contacto</a>
       </nav>
+      <div class="mobile-menu__foot">
+        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
+        <a href="tel:+525540284476">+52 55 4028 4476</a>
+      </div>
+    </div>
+
+    <main id="main" class="wrap">
+      <header class="page-head project-hero">
+        <div class="crumbs caps"><a href="index.html">Proyectos</a><span aria-hidden="true">/</span><span>01 de 07</span></div>
+        <h1 class="split">Fábrica de Cartuchos</h1>
+        <dl class="facts">
+          <div><dt class="caps">Tipo</dt><dd>Cocina residencial</dd></div>
+          <div><dt class="caps">Paleta de color</dt><dd><ul class="swatches" aria-label="Colores: #b4a994, #716451, #c3a47b"><li style="--c:#b4a994" title="#b4a994"></li><li style="--c:#716451" title="#716451"></li><li style="--c:#c3a47b" title="#c3a47b"></li></ul></dd></div>
+        </dl>
+      </header>
+
+      <section class="project-story project-story--media" aria-label="Sobre el proyecto">
+        <div class="project-lead project-lead--tall">
+          <button type="button" data-lightbox="0" aria-label="Ampliar imagen: Cocina con isla blanca y muebles verde salvia" style="view-transition-name:proj-fabrica-de-cartuchos">
+            <img src="../assets/images/p05-01.jpg" alt="Cocina con isla blanca y muebles verde salvia" width="768" height="576" style="aspect-ratio:4 / 3" fetchpriority="high" />
+          </button>
+        </div>
+        <div class="project-story__text">
+          <p class="eyebrow">El proyecto</p>
+          <p class="lead" data-reveal>Una cocina funcional y acogedora para una familia de dos.</p>
+          <p data-reveal class="project-story__body">Pensado para una familia de dos, este proyecto combina colores suaves y divertidos que transmiten frescura y entusiasmo. La cocina se concibe como un espacio funcional y acogedor, con un diseño ligero y creativo que acompaña el inicio de una nueva etapa.</p>
+        </div>
+      </section>
+
+      <div class="gallery">
+          <figure style="grid-column: span 3" data-reveal="clip" class="">
+            <button type="button" data-lightbox="1" aria-label="Ampliar imagen: Isla, parrilla y vista hacia la ventana">
+              <img src="../assets/images/p05-02.jpg" alt="Isla, parrilla y vista hacia la ventana" width="768" height="576" loading="lazy" decoding="async" style="aspect-ratio:4 / 3" />
+            </button>
+          </figure>
+          <figure style="grid-column: span 3" data-reveal="clip" class="">
+            <button type="button" data-lightbox="2" aria-label="Ampliar imagen: Muro de cocina con alacenas de madera clara y vitrinas">
+              <img src="../assets/images/p05-03.jpg" alt="Muro de cocina con alacenas de madera clara y vitrinas" width="896" height="506" loading="lazy" decoding="async" style="aspect-ratio:4 / 3" />
+            </button>
+          </figure>
+      </div>
+
+      <nav class="project-pager" aria-label="Más proyectos">
+        <a class="arrow-link prev-link" href="dr-alt-285.html"><span aria-hidden="true">←</span> Dr. Alt 285</a>
+        <a class="next-project" href="cocina-polanco.html" data-cursor>
+          <div>
+            <span class="eyebrow">Siguiente proyecto</span>
+            <span class="next-project__title">Cocina Polanco</span>
+          </div>
+          <div class="next-project__thumb"><img src="../assets/images/p06-02.jpg" alt="" width="672" height="896" loading="lazy" decoding="async" /></div>
+        </a>
+      </nav>
+
+      <ul hidden class="lightbox-sources"><li data-src="../assets/images/p05-01.jpg" data-alt="Cocina con isla blanca y muebles verde salvia"></li><li data-src="../assets/images/p05-02.jpg" data-alt="Isla, parrilla y vista hacia la ventana"></li><li data-src="../assets/images/p05-03.jpg" data-alt="Muro de cocina con alacenas de madera clara y vitrinas"></li></ul>
+      <dialog class="lightbox" aria-label="Galería de Fábrica de Cartuchos">
+        <img alt="" />
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Cerrar">✕</button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Imagen anterior">←</button>
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Imagen siguiente">→</button>
+        <p class="lightbox__count caps" aria-live="polite"></p>
+      </dialog>
     </main>
 
     <footer class="site-footer">
-      <p>© <span data-year></span> Antonia Gallegos</p>
-      <div class="site-footer__links">
-        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
-        <a href="tel:+525540284476">(55) 4028 4476</a>
+      <div class="wrap">
+        <div class="site-footer__grid">
+          <div>
+            <h2>Espacios bien <em>pensados</em>, detalles que hacen la diferencia.</h2>
+          </div>
+          <div>
+            <span class="caps">Navegación</span>
+            <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../about.html">Sobre mí</a></li>
+            <li><a href="../projects/index.html">Proyectos</a></li>
+            <li><a href="../cv.html">CV</a></li>
+            <li><a href="../contact.html">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <span class="caps">Contacto</span>
+            <ul>
+              <li><a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a></li>
+              <li><a href="tel:+525540284476">+52 55 4028 4476</a></li>
+              <li><a href="../assets/cv/CV-Antonia-Gallegos.pdf" target="_blank" rel="noopener">CV en PDF</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__name" aria-hidden="true">Antonia Gallegos</p>
+      </div>
+      <div class="site-footer__base">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem">
+          <span>© <span data-year>2026</span> Antonia Gallegos · Arquitecta especialista en interiores</span>
+          <button class="to-top" type="button">Volver arriba ↑</button>
+        </div>
       </div>
     </footer>
-    <script src="../assets/js/main.js" defer></script>
+
+    <div class="cursor" aria-hidden="true">Ver</div>
+    <script src="../assets/js/main.js?v=4" defer></script>
   </body>
 </html>

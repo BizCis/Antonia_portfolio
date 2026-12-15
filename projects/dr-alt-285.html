@@ -3,82 +3,163 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Dr. Alt 285 — estudio creativo. Antonia Gallegos." />
-    <title>Dr. Alt 285 — Antonia Gallegos</title>
+    <title>Dr. Alt 285 — Estudio creativo · Antonia Gallegos</title>
+    <meta name="description" content="Dr. Alt 285: estudio creativo con ilustración, vegetación y mobiliario a medida; una jungla interior llena de luz. Proyecto de Antonia Gallegos." />
+    <meta name="theme-color" content="#f8f1e3" />
+    <link rel="canonical" href="https://bizcis.github.io/Antonia_portfolio/projects/dr-alt-285.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Antonia Gallegos — Arquitectura e interiorismo" />
+    <meta property="og:title" content="Dr. Alt 285 — Estudio creativo · Antonia Gallegos" />
+    <meta property="og:description" content="Dr. Alt 285: estudio creativo con ilustración, vegetación y mobiliario a medida; una jungla interior llena de luz. Proyecto de Antonia Gallegos." />
+    <meta property="og:url" content="https://bizcis.github.io/Antonia_portfolio/projects/dr-alt-285.html" />
+    <meta property="og:image" content="https://bizcis.github.io/Antonia_portfolio/assets/images/p11-02.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300..700;1,62.5,300..700&family=Mrs+Saint+Delafield&display=swap" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
+
     <header class="site-header">
-      <a class="brand" href="../index.html">Antonia Gallegos</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
-        <span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Principal">
-        <a href="../about.html">Quién soy</a>
-        <a href="index.html" aria-current="page">Proyectos</a>
-        <a href="../cv.html">CV</a>
-        <a href="../contact.html">Conectar</a>
+      <nav class="wrap site-header__inner" aria-label="Principal">
+        <div class="site-nav site-nav--left">
+          <a href="../about.html">Sobre mí</a>
+          <a href="../projects/index.html" aria-current="page">Proyectos</a>
+        </div>
+        <a class="brand" href="../index.html">Antonia Gallegos</a>
+        <div class="site-nav site-nav--right">
+          <a href="../cv.html">CV</a>
+          <a href="../contact.html">Contacto</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__label">Menú</span><span class="nav-toggle__icon" aria-hidden="true"></span>
+        </button>
       </nav>
     </header>
 
-    <main id="main" class="project-detail">
-      <div class="project-detail__top">
-        <div>
-          <p class="project-detail__kicker">Proyecto</p>
-          <hr class="accent-rule" />
-          <h1>Dr. Alt 285</h1>
-        </div>
-        <p class="mark side-mark"><span>Antonia Gallegos</span><span>Arquitecta</span></p>
-      </div>
-
-      <div class="project-gallery project-gallery--wide">
-        <img src="../assets/images/p11-01.jpg" alt="Dr. Alt 285 — estudio" />
-        <img src="../assets/images/p11-02.jpg" alt="Dr. Alt 285 — vegetación e interior" />
-      </div>
-      <div class="project-gallery" style="margin-top: 0.75rem">
-        <img src="../assets/images/p12-01.jpg" alt="Dr. Alt 285 — detalle 1" loading="lazy" />
-        <img src="../assets/images/p12-02.jpg" alt="Dr. Alt 285 — detalle 2" loading="lazy" />
-        <img src="../assets/images/p12-03.jpg" alt="Dr. Alt 285 — detalle 3" loading="lazy" />
-      </div>
-
-      <div class="project-detail__bottom">
-        <p>
-          Estudio diseñado para un hombre muy creativo, este proyecto integra
-          ilustración, vegetación y mobiliario a medida, dialogando con el
-          carácter original del edificio. La propuesta busca crear una jungla
-          interior inundada de luz, dando como resultado un espacio creativo,
-          fresco y estimulante.
-        </p>
-        <aside class="palette" aria-label="Paleta de colores">
-          <h2>Paleta de colores</h2>
-          <ul class="palette__swatches">
-            <li style="background:#345240" title="#345240"></li>
-            <li style="background:#191611" title="#191611"></li>
-            <li style="background:#c07a35" title="#c07a35"></li>
-          </ul>
-        </aside>
-      </div>
-
-      <nav class="project-nav" aria-label="Proyectos vecinos">
-        <a href="cocina-oculta.html">← Cocina Oculta</a>
-        <a href="fabrica-de-cartuchos.html">Fábrica de Cartuchos →</a>
+    <div class="mobile-menu" id="mobile-menu" inert>
+      <nav aria-label="Menú móvil">
+        <a href="../index.html"><span class="index-num">01</span>Inicio</a>
+        <a href="../about.html"><span class="index-num">02</span>Sobre mí</a>
+        <a href="../projects/index.html" aria-current="page"><span class="index-num">03</span>Proyectos</a>
+        <a href="../cv.html"><span class="index-num">04</span>CV</a>
+        <a href="../contact.html"><span class="index-num">05</span>Contacto</a>
       </nav>
+      <div class="mobile-menu__foot">
+        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
+        <a href="tel:+525540284476">+52 55 4028 4476</a>
+      </div>
+    </div>
+
+    <main id="main" class="wrap">
+      <header class="page-head project-hero">
+        <div class="crumbs caps"><a href="index.html">Proyectos</a><span aria-hidden="true">/</span><span>07 de 07</span></div>
+        <h1 class="split">Dr. Alt 285</h1>
+        <dl class="facts">
+          <div><dt class="caps">Tipo</dt><dd>Estudio creativo</dd></div>
+          <div><dt class="caps">Paleta de color</dt><dd><ul class="swatches" aria-label="Colores: #345240, #191611, #c07a35"><li style="--c:#345240" title="#345240"></li><li style="--c:#191611" title="#191611"></li><li style="--c:#c07a35" title="#c07a35"></li></ul></dd></div>
+        </dl>
+      </header>
+
+      <div class="project-lead">
+        <button type="button" data-lightbox="0" aria-label="Ampliar imagen: Cocina de madera con vigas iluminadas y comedor redondo" style="view-transition-name:proj-dr-alt-285">
+          <img src="../assets/images/p11-02.jpg" alt="Cocina de madera con vigas iluminadas y comedor redondo" width="1600" height="900" style="aspect-ratio:3 / 2" fetchpriority="high" />
+        </button>
+      </div>
+
+      <section class="project-story" aria-label="Sobre el proyecto">
+        <div class="project-story__text">
+          <p class="eyebrow">El proyecto</p>
+          <p class="lead" data-reveal>Una jungla interior, inundada de luz.</p>
+          <p data-reveal class="project-story__body">Diseñado para un cliente de espíritu creativo, este estudio integra ilustración, vegetación y mobiliario a medida en diálogo con el carácter original del edificio. La propuesta crea una jungla interior inundada de luz: un espacio fresco y estimulante.</p>
+        </div>
+      </section>
+
+      <div class="gallery">
+          <figure style="grid-column: span 6" data-reveal="clip" class="is-wide">
+            <button type="button" data-lightbox="1" aria-label="Ampliar imagen: Estudio de doble altura con plantas colgantes y ventanal de herrería">
+              <img src="../assets/images/p11-01.jpg" alt="Estudio de doble altura con plantas colgantes y ventanal de herrería" width="1600" height="900" loading="lazy" decoding="async" style="aspect-ratio:16 / 9" />
+            </button>
+          </figure>
+          <figure style="grid-column: span 2" data-reveal="clip" class="">
+            <button type="button" data-lightbox="2" aria-label="Ampliar imagen: Plantas colgantes frente al ventanal con luz cálida">
+              <img src="../assets/images/p12-01.jpg" alt="Plantas colgantes frente al ventanal con luz cálida" width="960" height="1280" loading="lazy" decoding="async" style="aspect-ratio:3 / 4" />
+            </button>
+          </figure>
+          <figure style="grid-column: span 2" data-reveal="clip" class="">
+            <button type="button" data-lightbox="3" aria-label="Ampliar imagen: Pasillo exterior con jardín y fachada de vidrio">
+              <img src="../assets/images/p12-03.jpg" alt="Pasillo exterior con jardín y fachada de vidrio" width="720" height="960" loading="lazy" decoding="async" style="aspect-ratio:3 / 4" />
+            </button>
+          </figure>
+          <figure style="grid-column: span 2" data-reveal="clip" class="">
+            <button type="button" data-lightbox="4" aria-label="Ampliar imagen: Lámparas colgantes cobrizas bajo el entrepiso de madera">
+              <img src="../assets/images/p12-04.jpg" alt="Lámparas colgantes cobrizas bajo el entrepiso de madera" width="672" height="896" loading="lazy" decoding="async" style="aspect-ratio:3 / 4" />
+            </button>
+          </figure>
+      </div>
+
+      <nav class="project-pager" aria-label="Más proyectos">
+        <a class="arrow-link prev-link" href="cocina-oculta.html"><span aria-hidden="true">←</span> Cocina Oculta</a>
+        <a class="next-project" href="fabrica-de-cartuchos.html" data-cursor>
+          <div>
+            <span class="eyebrow">Siguiente proyecto</span>
+            <span class="next-project__title">Fábrica de Cartuchos</span>
+          </div>
+          <div class="next-project__thumb"><img src="../assets/images/p05-01.jpg" alt="" width="768" height="576" loading="lazy" decoding="async" /></div>
+        </a>
+      </nav>
+
+      <ul hidden class="lightbox-sources"><li data-src="../assets/images/p11-02.jpg" data-alt="Cocina de madera con vigas iluminadas y comedor redondo"></li><li data-src="../assets/images/p11-01.jpg" data-alt="Estudio de doble altura con plantas colgantes y ventanal de herrería"></li><li data-src="../assets/images/p12-01.jpg" data-alt="Plantas colgantes frente al ventanal con luz cálida"></li><li data-src="../assets/images/p12-03.jpg" data-alt="Pasillo exterior con jardín y fachada de vidrio"></li><li data-src="../assets/images/p12-04.jpg" data-alt="Lámparas colgantes cobrizas bajo el entrepiso de madera"></li></ul>
+      <dialog class="lightbox" aria-label="Galería de Dr. Alt 285">
+        <img alt="" />
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Cerrar">✕</button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Imagen anterior">←</button>
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Imagen siguiente">→</button>
+        <p class="lightbox__count caps" aria-live="polite"></p>
+      </dialog>
     </main>
 
     <footer class="site-footer">
-      <p>© <span data-year></span> Antonia Gallegos</p>
-      <div class="site-footer__links">
-        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
-        <a href="tel:+525540284476">(55) 4028 4476</a>
+      <div class="wrap">
+        <div class="site-footer__grid">
+          <div>
+            <h2>Espacios bien <em>pensados</em>, detalles que hacen la diferencia.</h2>
+          </div>
+          <div>
+            <span class="caps">Navegación</span>
+            <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../about.html">Sobre mí</a></li>
+            <li><a href="../projects/index.html">Proyectos</a></li>
+            <li><a href="../cv.html">CV</a></li>
+            <li><a href="../contact.html">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <span class="caps">Contacto</span>
+            <ul>
+              <li><a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a></li>
+              <li><a href="tel:+525540284476">+52 55 4028 4476</a></li>
+              <li><a href="../assets/cv/CV-Antonia-Gallegos.pdf" target="_blank" rel="noopener">CV en PDF</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__name" aria-hidden="true">Antonia Gallegos</p>
+      </div>
+      <div class="site-footer__base">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem">
+          <span>© <span data-year>2026</span> Antonia Gallegos · Arquitecta especialista en interiores</span>
+          <button class="to-top" type="button">Volver arriba ↑</button>
+        </div>
       </div>
     </footer>
-    <script src="../assets/js/main.js" defer></script>
+
+    <div class="cursor" aria-hidden="true">Ver</div>
+    <script src="../assets/js/main.js?v=4" defer></script>
   </body>
 </html>

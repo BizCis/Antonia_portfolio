@@ -3,124 +3,205 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Proyectos de interiores — Antonia Gallegos."
-    />
     <title>Proyectos — Antonia Gallegos</title>
+    <meta name="description" content="Proyectos de interiorismo de Antonia Gallegos: cocinas residenciales, oficinas en la Condesa y un estudio creativo, con mobiliario a medida." />
+    <meta name="theme-color" content="#f8f1e3" />
+    <link rel="canonical" href="https://bizcis.github.io/Antonia_portfolio/projects/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Antonia Gallegos — Arquitectura e interiorismo" />
+    <meta property="og:title" content="Proyectos — Antonia Gallegos" />
+    <meta property="og:description" content="Proyectos de interiorismo de Antonia Gallegos: cocinas residenciales, oficinas en la Condesa y un estudio creativo, con mobiliario a medida." />
+    <meta property="og:url" content="https://bizcis.github.io/Antonia_portfolio/projects/" />
+    <meta property="og:image" content="https://bizcis.github.io/Antonia_portfolio/assets/images/p11-01.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+Display:ital,wdth,wght@0,62.5,300..700;1,62.5,300..700&family=Mrs+Saint+Delafield&display=swap" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
 
     <header class="site-header">
-      <a class="brand" href="../index.html">Antonia Gallegos</a>
-      <button
-        class="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="site-nav"
-        aria-label="Abrir menú"
-      >
-        <span></span>
-        <span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Principal">
-        <a href="../about.html">Quién soy</a>
-        <a href="index.html" aria-current="page">Proyectos</a>
-        <a href="../cv.html">CV</a>
-        <a href="../contact.html">Conectar</a>
+      <nav class="wrap site-header__inner" aria-label="Principal">
+        <div class="site-nav site-nav--left">
+          <a href="../about.html">Sobre mí</a>
+          <a href="../projects/index.html" aria-current="page">Proyectos</a>
+        </div>
+        <a class="brand" href="../index.html">Antonia Gallegos</a>
+        <div class="site-nav site-nav--right">
+          <a href="../cv.html">CV</a>
+          <a href="../contact.html">Contacto</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__label">Menú</span><span class="nav-toggle__icon" aria-hidden="true"></span>
+        </button>
       </nav>
     </header>
 
-    <main id="main" class="page">
-      <header class="page-hero">
-        <p class="mark">Antonia Gallegos · Arquitecta</p>
-        <h1>Proyectos</h1>
-        <hr class="accent-rule" />
+    <div class="mobile-menu" id="mobile-menu" inert>
+      <nav aria-label="Menú móvil">
+        <a href="../index.html"><span class="index-num">01</span>Inicio</a>
+        <a href="../about.html"><span class="index-num">02</span>Sobre mí</a>
+        <a href="../projects/index.html" aria-current="page"><span class="index-num">03</span>Proyectos</a>
+        <a href="../cv.html"><span class="index-num">04</span>CV</a>
+        <a href="../contact.html"><span class="index-num">05</span>Contacto</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
+        <a href="tel:+525540284476">+52 55 4028 4476</a>
+      </div>
+    </div>
+
+    <main id="main" class="wrap">
+      <header class="page-head">
+        <span class="eyebrow">7 proyectos · Interiorismo</span>
+        <div class="page-head__row">
+          <h1 class="split">Proyectos</h1>
+          <p class="page-head__lede" data-reveal>Cocinas, oficinas y estudios diseñados a la medida de quienes los habitan, del concepto a la obra.</p>
+        </div>
       </header>
 
-      <ul class="project-grid">
-        <li>
-          <a class="project-card" href="fabrica-de-cartuchos.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p05-02.jpg" alt="Fábrica de Cartuchos" loading="lazy" />
+      <div class="filters" role="group" aria-label="Filtrar proyectos">
+        <button type="button" data-filter="all" aria-pressed="true">Todos<sup>7</sup></button>
+        <button type="button" data-filter="cocinas" aria-pressed="false">Cocinas<sup>5</sup></button>
+        <button type="button" data-filter="trabajo" aria-pressed="false">Espacios de trabajo<sup>2</sup></button>
+      </div>
+
+      <ul class="work-grid">
+        <li data-cat="cocinas">
+          <a class="work-card" href="fabrica-de-cartuchos.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-fabrica-de-cartuchos">
+              <img src="../assets/images/p05-01.jpg" alt="Fábrica de Cartuchos — Cocina con isla blanca y muebles verde salvia" width="768" height="576" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Fábrica de Cartuchos</h2>
+            <div class="work-card__meta">
+              <span class="index-num">01</span>
+              <h2>Fábrica de Cartuchos</h2>
+              <span class="caps">Cocina residencial</span>
+              <p>Colores suaves para el inicio de una nueva etapa</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="cocina-polanco.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p06-02.jpg" alt="Cocina Polanco" loading="lazy" />
+        <li data-cat="cocinas">
+          <a class="work-card" href="cocina-polanco.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-cocina-polanco">
+              <img src="../assets/images/p06-02.jpg" alt="Cocina Polanco — Cocina en U con barra de madera y cubierta de mármol" width="672" height="896" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Cocina Polanco</h2>
+            <div class="work-card__meta">
+              <span class="index-num">02</span>
+              <h2>Cocina Polanco</h2>
+              <span class="caps">Cocina residencial · Polanco</span>
+              <p>Sobriedad, madera y luz cálida</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="torre-miyana.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p07-03.jpg" alt="Torre Miyana" loading="lazy" />
+        <li data-cat="cocinas">
+          <a class="work-card" href="torre-miyana.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-torre-miyana">
+              <img src="../assets/images/p07-03.jpg" alt="Torre Miyana — Cocina en madera oscura con repisas metálicas frente a la ventana" width="1172" height="813" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Torre Miyana</h2>
+            <div class="work-card__meta">
+              <span class="index-num">03</span>
+              <h2>Torre Miyana</h2>
+              <span class="caps">Cocina residencial</span>
+              <p>Cada centímetro aprovechado, con estética sobria</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="amsterdam.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p08-03.jpg" alt="Amsterdam" loading="lazy" />
+        <li data-cat="trabajo">
+          <a class="work-card" href="amsterdam.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-amsterdam">
+              <img src="../assets/images/p08-01.jpg" alt="Amsterdam — Librero de estructura metálica negra con plantas frente a la cocineta" width="576" height="768" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Amsterdam</h2>
+            <div class="work-card__meta">
+              <span class="index-num">04</span>
+              <h2>Amsterdam</h2>
+              <span class="caps">Oficinas · Colonia Condesa</span>
+              <p>Estructura metálica y texturas suaves para trabajar</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="pablo-y-nancy.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p09-03.jpg" alt="Pablo y Nancy" loading="lazy" />
+        <li data-cat="cocinas">
+          <a class="work-card" href="pablo-y-nancy.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-pablo-y-nancy">
+              <img src="../assets/images/p09-02.jpg" alt="Pablo y Nancy — Tarja de acero y cubierta blanca con muebles de madera" width="576" height="768" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Pablo y Nancy</h2>
+            <div class="work-card__meta">
+              <span class="index-num">05</span>
+              <h2>Pablo y Nancy</h2>
+              <span class="caps">Cocina residencial</span>
+              <p>Luz, colores claros y un rincón secreto para el café</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="cocina-oculta.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p10-04.jpg" alt="Cocina Oculta" loading="lazy" />
+        <li data-cat="cocinas">
+          <a class="work-card" href="cocina-oculta.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-cocina-oculta">
+              <img src="../assets/images/p10-03.jpg" alt="Cocina Oculta — Muro de muebles blancos con refrigerador y alacena integrada" width="768" height="1024" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Cocina Oculta</h2>
+            <div class="work-card__meta">
+              <span class="index-num">06</span>
+              <h2>Cocina Oculta</h2>
+              <span class="caps">Cocina residencial</span>
+              <p>Discreción, limpieza visual y una caja fuerte oculta</p>
+            </div>
           </a>
         </li>
-        <li>
-          <a class="project-card" href="dr-alt-285.html">
-            <div class="project-card__media">
-              <img src="../assets/images/p11-01.jpg" alt="Dr. Alt 285" loading="lazy" />
+        <li data-cat="trabajo">
+          <a class="work-card" href="dr-alt-285.html" data-cursor>
+            <div class="work-card__media" data-reveal="clip" style="view-transition-name:proj-dr-alt-285">
+              <img src="../assets/images/p11-02.jpg" alt="Dr. Alt 285 — Estudio de doble altura con plantas colgantes y ventanal de herrería" width="1600" height="900" loading="lazy" decoding="async" />
             </div>
-            <p class="project-card__label">Proyecto</p>
-            <h2 class="project-card__title">Dr. Alt 285</h2>
+            <div class="work-card__meta">
+              <span class="index-num">07</span>
+              <h2>Dr. Alt 285</h2>
+              <span class="caps">Estudio creativo</span>
+              <p>Una jungla interior inundada de luz</p>
+            </div>
           </a>
         </li>
       </ul>
     </main>
 
     <footer class="site-footer">
-      <p>© <span data-year></span> Antonia Gallegos</p>
-      <div class="site-footer__links">
-        <a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a>
-        <a href="tel:+525540284476">(55) 4028 4476</a>
+      <div class="wrap">
+        <div class="site-footer__grid">
+          <div>
+            <h2>Espacios bien <em>pensados</em>, detalles que hacen la diferencia.</h2>
+          </div>
+          <div>
+            <span class="caps">Navegación</span>
+            <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../about.html">Sobre mí</a></li>
+            <li><a href="../projects/index.html">Proyectos</a></li>
+            <li><a href="../cv.html">CV</a></li>
+            <li><a href="../contact.html">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <span class="caps">Contacto</span>
+            <ul>
+              <li><a href="mailto:gal_antt@outlook.com">gal_antt@outlook.com</a></li>
+              <li><a href="tel:+525540284476">+52 55 4028 4476</a></li>
+              <li><a href="../assets/cv/CV-Antonia-Gallegos.pdf" target="_blank" rel="noopener">CV en PDF</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__name" aria-hidden="true">Antonia Gallegos</p>
+      </div>
+      <div class="site-footer__base">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem">
+          <span>© <span data-year>2026</span> Antonia Gallegos · Arquitecta especialista en interiores</span>
+          <button class="to-top" type="button">Volver arriba ↑</button>
+        </div>
       </div>
     </footer>
 
-    <script src="../assets/js/main.js" defer></script>
+    <div class="cursor" aria-hidden="true">Ver</div>
+    <script src="../assets/js/main.js?v=4" defer></script>
   </body>
 </html>
